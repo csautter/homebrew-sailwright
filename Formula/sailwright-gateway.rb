@@ -10,23 +10,23 @@ class SailwrightGateway < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/csautter/sailwright/releases/download/v0.31.0/sailwright-gateway_0.31.0_darwin_arm64.tar.gz"
-      sha256 "606c7425da104a7d62cfa826c40b2103776e8b70879e5fc464dacf9d3b3fbe18"
+      url "https://github.com/csautter/sailwright/releases/download/v0.32.0/sailwright-gateway_0.32.0_darwin_arm64.tar.gz"
+      sha256 "ea72262500859ff3ae3a035f0dc7d400b876850ab1af84d769ee5118670c9dd2"
     end
     on_intel do
-      url "https://github.com/csautter/sailwright/releases/download/v0.31.0/sailwright-gateway_0.31.0_darwin_amd64.tar.gz"
-      sha256 "6ca93bc363815ae580c115e2b965348024a4c77842ac7fab37f3f22f0722c2dc"
+      url "https://github.com/csautter/sailwright/releases/download/v0.32.0/sailwright-gateway_0.32.0_darwin_amd64.tar.gz"
+      sha256 "c3faee61ced6505104d1216ba64e704486e759cbf0caa3004440271edb854550"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/csautter/sailwright/releases/download/v0.31.0/sailwright-gateway_0.31.0_linux_arm64.tar.gz"
-      sha256 "f457a5c4a6f1fd32e14d576e6089857ec97ac15a1636e41a05ea93fac97d2f1b"
+      url "https://github.com/csautter/sailwright/releases/download/v0.32.0/sailwright-gateway_0.32.0_linux_arm64.tar.gz"
+      sha256 "5423eda64c9cef67b0e828a5b93a778a93c49303653b3c766e7009177f03c011"
     end
     on_intel do
-      url "https://github.com/csautter/sailwright/releases/download/v0.31.0/sailwright-gateway_0.31.0_linux_amd64.tar.gz"
-      sha256 "c9f43f2a9e58b8a4228560ecd0a50567a097f154b5525e8b911b932f466a1de9"
+      url "https://github.com/csautter/sailwright/releases/download/v0.32.0/sailwright-gateway_0.32.0_linux_amd64.tar.gz"
+      sha256 "40ca2c851e287b617e64f31b9ba2cf2f4d8bf4236606a75f6561ed330a307b87"
     end
   end
 
